@@ -23,7 +23,7 @@ configurations.all {
 }
 
 dependencies {
-    val ktorVersion = "3.6.2"
+    val ktorVersion = "3.6.3"
 
     implementation(platform("tools.jackson:jackson-bom:3.3.1"))
     implementation("tools.jackson.core:jackson-databind")
